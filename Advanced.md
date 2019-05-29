@@ -1,15 +1,10 @@
 ## Build your own version of NEURO-LEARN
 
-![neuro-learn](neurolearn_v0314.png?raw=true "neuro-learn")
-
----
-
 ## Contents
 - [Contents](#contents)
 - [Django+Vue+Celery](#djangovuecelery)
   - [Environment](#environment)
   - [Build Project](#build-project)
-  - [Architecture Design](#architecture-design)
   - [Integrate Vue into Django](#integrate-vue-into-django)
   - [Integrate Celery into Django](#integrate-celery-into-django)
 - [NEURO-LEARN-WEB](#neuro-learn-web)
@@ -109,10 +104,6 @@ $ python manage.py createsuperuser
 [整合Django+Vue.js框架快速搭建web项目](https://cloud.tencent.com/developer/article/1005607)  
 [后端Django+前段Vue.js快速搭建项目](https://blog.csdn.net/Jack_wise/article/details/80690826)  
 [vue使用npm run build命令打包项目](https://www.haoht123.com/1678.html)
-
-### Architecture Design
-
-![architecture_design_web.png](architecture_design_web.png)
 
 ### Integrate Vue into Django
 
