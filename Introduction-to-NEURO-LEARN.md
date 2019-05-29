@@ -1,0 +1,1 @@
+# NEURO-LEARN: A Decentralized Solution for Pattern Analysis of Neuroimaging Data
