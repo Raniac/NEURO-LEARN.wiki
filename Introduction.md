@@ -1,1 +1,5 @@
-# NEURO-LEARN: A Decentralized Solution for Pattern Analysis of Neuroimaging Data
+## Introduction to NEURO-LEARN
+
+A decentralized solution for pattern analysis of neuroimaging data.
+
+## External Dependencies
