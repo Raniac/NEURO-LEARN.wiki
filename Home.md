@@ -19,3 +19,8 @@ If you think our work is useful and want to use it in your own research, we woul
 - Upload Data
 - Configure A task
 - View A Report
+
+[**Advanced**](https://github.com/Raniac/NEURO-LEARN/wiki/Advanced)
+
+- Django+Vue+Celery
+- NEURO-LEARN-WEB
