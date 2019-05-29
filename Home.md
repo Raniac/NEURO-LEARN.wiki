@@ -6,7 +6,16 @@ If you think our work is useful and want to use it in your own research, we woul
 
 ## Content
 
-[**Introduction**](https://github.com/Raniac/NEURO-LEARN/wiki/Introduction-to-NEURO-LEARN)
+[**Introduction**](https://github.com/Raniac/NEURO-LEARN/wiki/Introduction)
 
-- A Decentralized Solution for Pattern Analysis of Neuroimaging Data
+- Introduction to NEURO-LEARN
 - External Dependencies
+
+[**Getting Started**](https://github.com/Raniac/NEURO-LEARN/wiki/Getting-Started)
+
+- What does NEURO-LEARN do?
+- Join A Project
+- Prepare Data
+- Upload Data
+- Configure A task
+- View A Report
