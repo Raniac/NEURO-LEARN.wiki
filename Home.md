@@ -20,6 +20,12 @@ If you think our work is useful and want to use it in your own research, we woul
 - Configure A task
 - View A Report
 
+[**Reference**](https://github.com/Raniac/NEURO-LEARN/wiki/Reference)
+
+- Feature Reduction
+- Classification
+- Regression
+
 [**Advanced**](https://github.com/Raniac/NEURO-LEARN/wiki/Advanced)
 
 - Django+Vue+Celery
