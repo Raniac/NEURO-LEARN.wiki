@@ -27,7 +27,7 @@ For a particular machine learning task, the way to create it is submitting a tas
 ## View A Report
 
 To view a report, you can click the message button on the top bar and go to the submissions overview page.
-<div align="center"><img src="https://github.com/Raniac/NEURO-LEARN/blob/master/doc/img/message_button.png?raw=true" alt="message_button" width="800px"></div>
+<div align="center"><img src="https://github.com/Raniac/NEURO-LEARN/blob/master/doc/img/message_dropmenu.png?raw=true" alt="message_button" width="800px"></div>
 In this page, you can see the static of submitted tasks can double-click on a recent task to view its report.
 <div align="center"><img src="https://github.com/Raniac/NEURO-LEARN/blob/master/doc/img/analysis_overview.png?raw=true" alt="analysis_overview" width="800px"></div>
 You can also click on 'SHOW ALL' to see all the submissions, where you can select multiple tasks and view their reports at the same time.
