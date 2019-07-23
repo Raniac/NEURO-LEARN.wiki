@@ -5,8 +5,8 @@ NEURO-LEARN is a decentralized solution for pattern analysis of neuroimaging dat
 ## Prerequisites
 
 - Although NEURO-LEARN provides an easy-to-use platform for the pattern analysis of derived neuroimaging data, we expect you to have the basic knowledge of what machine learning techniques does and how to use them;
-- The web application of NEURO-LEARN is developed and tested on a Ubuntu machine, hence we suggest you to access it via a Ubuntu machine as well. However, you are welcome to use on a Windows machine and inform us of any problem you encounter during the usage;
-- Before using NEURO-LEARN as a solution for pattern analysis of neuroimaging data, we strongly suggest you to read our paper so that you can have an idea of what we are trying to accomplish by NEURO-LEARN.
+- The web application of NEURO-LEARN is developed and tested on a Ubuntu machine, hence we suggest you to access it via a Ubuntu machine as well. However, you are welcome to use it on a Windows machine and inform us of any problem you encounter during the usage;
+- Before using NEURO-LEARN as a solution for pattern analysis of neuroimaging data, we strongly recommend you to read our paper so that you can have a general idea of what we are trying to accomplish by NEURO-LEARN.
 
 ## Join A Project
 
@@ -40,3 +40,7 @@ You can also click on 'SHOW ALL' to see all the submissions, where you can selec
 <div align="center"><img src="https://github.com/Raniac/NEURO-LEARN/blob/master/doc/img/multi-select_submissions.png?raw=true" alt="multi-select_submissions" width="800px"></div>
 The viewer page is where you can see the reports, and the reports provide sufficient information for you to evaluate your tasks.
 <div align="center"><img src="https://github.com/Raniac/NEURO-LEARN/blob/master/doc/img/multi-reports_viewer.png?raw=true" alt="multi-reports_viewer" width="800px"></div>
+
+## Next Step
+
+Now that you are familiar with how to use the web app provided by NEURO-LEARN, the next step would be reading the [reference](https://github.com/Raniac/NEURO-LEARN/wiki/Reference) and grasp the full functionality of it.
