@@ -2,6 +2,12 @@
 
 NEURO-LEARN is a decentralized solution for pattern analysis of neuroimaging data. It helps neuroscientists to solve the issues of high dimension and low sample size of neuroimaging data by collaborative data and workflow sharing. _(Note: the username and password for the demo page are both 'admin'.)_
 
+## Prerequisites
+
+- Although NEURO-LEARN provides an easy-to-use platform for the pattern analysis of derived neuroimaging data, we expect you to have the basic knowledge of what machine learning techniques does and how to use them;
+- The web application of NEURO-LEARN is developed and tested on a Ubuntu machine, hence we suggest you to access it via a Ubuntu machine as well. However, you are welcome to use on a Windows machine and inform us of any problem you encounter during the usage;
+- Before using NEURO-LEARN as a solution for pattern analysis of neuroimaging data, we strongly suggest you to read our paper so that you can have an idea of what we are trying to accomplish by NEURO-LEARN.
+
 ## Join A Project
 
 As data are organized by projects, users can join different projects in order to upload and manage their data.
