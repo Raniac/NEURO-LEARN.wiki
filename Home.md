@@ -11,6 +11,7 @@ If you think our work is useful and want to use it in your own research, we woul
 
 - Introduction to NEURO-LEARN
 - External Dependencies
+- Fast Deployment
 
 [**Getting Started**](https://github.com/Raniac/NEURO-LEARN/wiki/Getting-Started)
 
