@@ -1,4 +1,4 @@
-![neuro-learn](https://raw.githubusercontent.com/Raniac/NEURO-LEARN/master/doc/img/NL.png?raw=true "neuro-learn")
+![neuro-learn](https://raw.githubusercontent.com/Raniac/NEURO-LEARN/master/doc/img/logo.png?raw=true "neuro-learn")
 # NEURO-LEARN Documentation
 
 This documentation contains everything you need to know about NEURO-LEARN, including the core features of the Web platform and how this tool can be utilized to perform collaborative multi-variate pattern analysis on neuroimaging data. Moreover, if you are a developer, you might also find this documentation useful should you build your own version of NEURO-LEARN.
