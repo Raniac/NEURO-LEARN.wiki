@@ -26,9 +26,11 @@ If you think our work is useful and want to use it in your own research, we woul
 
 [**Reference**](https://github.com/Raniac/NEURO-LEARN/wiki/Reference)
 
-- Feature Reduction
-- Classification
-- Regression
+- Machine Learning
+  - Feature Reduction
+  - Classification
+  - Regression
+- Deep Learning
 
 [**Advanced**](https://github.com/Raniac/NEURO-LEARN/wiki/Advanced)
 
