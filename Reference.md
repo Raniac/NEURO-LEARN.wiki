@@ -1,5 +1,9 @@
-## Feature Reduction
+## Machine Learning
 
-## Classification
+### Feature Reduction
 
-## Regression 
+### Classification
+
+### Regression
+
+## Deep Learning
